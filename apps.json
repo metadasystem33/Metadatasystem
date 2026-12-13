@@ -23190,6 +23190,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "hermes-desktop",
+    "description": "Official Hermes Desktop application by Nous Research...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/hermes-desktop.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "hermes-desktop-pet",
     "description": "Interactive AI Desktop Pet Companion with Live2D & 3D WebGL, Kokoro Neural TTS, Spotify Mini Player, and Tiling Window Manager....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/hermes-desktop-pet.png",
@@ -65733,6 +65739,12 @@
     "packageName": "zrythm",
     "description": "A digital audio workstation tailored for both professionals and beginners, offering an intuitive interface and robust functionality...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/zrythm.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "zsh-patina",
+    "description": "A blazingly fast Zsh plugin performing syntax highlighting of your command line while you type...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/zsh-patina.png",
     "arch": ["x86_64"]
   },
   {
