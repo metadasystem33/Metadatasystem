@@ -9744,12 +9744,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "cliptray",
-    "description": "Clipboard-manager....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/cliptray.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "clipvault",
     "description": "A secure and encrypted synchronized pasteboard tool....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/clipvault.png",
@@ -29136,12 +29130,6 @@
     "arch": ["x86_64","aarch64"]
   },
   {
-    "packageName": "leapp",
-    "description": "The DevTool to access your cloud...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/leapp.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "learnharness",
     "description": "Agent harness for learning difficult things...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/learnharness.png",
@@ -33897,12 +33885,6 @@
     "packageName": "minivibe",
     "description": "The Minimax-as-a-Jarvis coding partner IDE. One model, one workspace — a partner, not an agent....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/minivibe.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "minixs-launcher",
-    "description": "desktop GUI launcher for MiniXS — one-click updates, GPU/VRAM-aware presets, Agility SDK & upscaler setup, Lab Runs, and sanitized log exports....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/minixs-launcher.png",
     "arch": ["x86_64"]
   },
   {
