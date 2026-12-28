@@ -18714,6 +18714,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "filecat",
+    "description": "A cross-platform file manager with multiple panels and tabs, deep file inspection, deleted-file recovery, and support for archives and remote servers...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/filecat.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "filegram",
     "description": "Lightweight and fast utility for disk space analyzer with interactive tree map. Written in Rust...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/filegram.png",
