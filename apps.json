@@ -35010,12 +35010,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "matrix-duo",
-    "description": "Morpheus-Werkzeuge, Werksabbild, Installer, Recovery, Startabbild, Kernel- und Treiber-Patches...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/matrix-duo.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "mattermost-desktop",
     "description": "Secure collaboration across entire software development...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/mattermost-desktop.png",
